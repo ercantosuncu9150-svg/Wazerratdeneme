@@ -1,0 +1,13 @@
+{
+  "name": "link-takip-sistemi",
+  "version": "1.0.0",
+  "description": "Link takip sistemi",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.0"
+  }
+}
